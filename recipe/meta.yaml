@@ -3,7 +3,7 @@
 
 package:
   name: r-plutor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f686658f1cdb98cb37a9f816153f9df03da170c1701d26703054be980fd99c27
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
